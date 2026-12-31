@@ -1,0 +1,91 @@
+{
+  "kind": "m3-studio-seed",
+  "schemaVersion": "1.0.0",
+  "deviceProfiles": [
+    { "id": "pixel-7", "label": { "he": "פיקסל 7", "en": "Pixel 7" }, "widthPx": 412, "heightPx": 915, "devicePixelRatio": 2.625, "sizeClass": "compact", "cornerRadiusPx": 28, "safeArea": { "top": 24, "bottom": 24 }, "defaultThemePack": "m3_stock" },
+    { "id": "galaxy-s24", "label": { "he": "גלקסי S24", "en": "Galaxy S24" }, "widthPx": 360, "heightPx": 780, "devicePixelRatio": 3, "sizeClass": "compact", "cornerRadiusPx": 30, "safeArea": { "top": 26, "bottom": 24 }, "defaultThemePack": "oneui7" },
+    { "id": "iphone-16-pro", "label": { "he": "אייפון 16 פרו", "en": "iPhone 16 Pro" }, "widthPx": 402, "heightPx": 874, "devicePixelRatio": 3, "sizeClass": "compact", "cornerRadiusPx": 55, "safeArea": { "top": 59, "bottom": 34 }, "defaultThemePack": "m3_stock" },
+    { "id": "galaxy-z-fold6-inner", "label": { "he": "גלקסי Z Fold6 (מסך פנימי)", "en": "Galaxy Z Fold6 (inner)" }, "widthPx": 673, "heightPx": 841, "devicePixelRatio": 2.25, "sizeClass": "medium", "cornerRadiusPx": 26, "safeArea": { "top": 24, "bottom": 20 }, "defaultThemePack": "oneui7" },
+    { "id": "pixel-tablet", "label": { "he": "פיקסל טאבלט", "en": "Pixel Tablet" }, "widthPx": 1024, "heightPx": 1368, "devicePixelRatio": 2, "sizeClass": "expanded", "cornerRadiusPx": 16, "safeArea": { "top": 24, "bottom": 24 }, "defaultThemePack": "m3_stock" }
+  ],
+  "project": {
+    "schemaVersion": "1.0.0",
+    "id": "whatsapp-demo",
+    "name": "וואטסאפ — דמו (RTL)",
+    "createdAt": "2026-12-29T00:00:00.000Z",
+    "updatedAt": "2026-12-29T00:00:00.000Z",
+    "activeDeviceProfileId": "pixel-7",
+    "screens": [
+      {
+        "id": "wa-chats",
+        "name": "WhatsApp — צ'אטים",
+        "appAccent": "whatsapp",
+        "themePack": "m3_stock",
+        "root": {
+          "id": "wa-chats-root", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 0, "inline": 0 }, "gap": 0,
+          "children": [
+            { "id": "wa-chats-appbar", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 0, "inline": 0 }, "gap": 0, "children": [],
+              "block": { "id": "wa-chats-appbar-blk", "type": "top_app_bar", "props": { "title": { "he": "WhatsApp" }, "showBack": false, "tabs": [{ "he": "צ'אטים" }, { "he": "עדכונים" }, { "he": "קהילות" }], "activeTab": 0 }, "actions": [] } },
+            { "id": "wa-chats-search", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 4, "inline": 8 }, "gap": 0, "children": [],
+              "block": { "id": "wa-chats-search-blk", "type": "search_bar", "props": { "placeholder": { "he": "חיפוש" } }, "actions": [] } },
+            { "id": "wa-chats-chips", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 4, "inline": 8 }, "gap": 0, "children": [],
+              "block": { "id": "wa-chats-chips-blk", "type": "filter_chips", "props": { "chips": [{ "he": "הכל" }, { "he": "לא נקראו" }, { "he": "מועדפים" }, { "he": "קבוצות" }], "selected": 0 }, "actions": [] } },
+            { "id": "wa-chats-empty", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 24, "inline": 16 }, "gap": 0, "children": [],
+              "block": { "id": "wa-chats-empty-blk", "type": "card", "props": { "title": { "he": "אין צ'אטים" }, "message": { "he": "התחל שיחה חדשה עם אנשי הקשר שלך" }, "visible": false }, "actions": [] } },
+            { "id": "wa-chats-list", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 4, "inline": 0 }, "gap": 2, "children": [
+              { "id": "chat-item-yael", "type": "flex", "direction": "row", "justifyContent": "start", "alignItems": "center", "wrap": false, "padding": { "block": 8, "inline": 16 }, "gap": 12, "children": [],
+                "block": { "id": "chat-item-yael-blk", "type": "list_item", "props": { "title": { "he": "יעל כהן" }, "subtitle": { "he": "שלום! מה קורה?" }, "timestamp": "14:32", "avatarInitials": "יע", "unread": 2 },
+                  "actions": [{ "type": "navigate", "targetScreenId": "wa-conversation", "transition": "shared_axis_x" }] } },
+              { "id": "chat-item-avi", "type": "flex", "direction": "row", "justifyContent": "start", "alignItems": "center", "wrap": false, "padding": { "block": 8, "inline": 16 }, "gap": 12, "children": [],
+                "block": { "id": "chat-item-avi-blk", "type": "list_item", "props": { "title": { "he": "אבי לוי" }, "subtitle": { "he": "אני בדרך 🚗" }, "timestamp": "13:58", "avatarInitials": "אל", "unread": 0 },
+                  "actions": [{ "type": "navigate", "targetScreenId": "wa-conversation", "transition": "shared_axis_x" }] } },
+              { "id": "chat-item-noa", "type": "flex", "direction": "row", "justifyContent": "start", "alignItems": "center", "wrap": false, "padding": { "block": 8, "inline": 16 }, "gap": 12, "children": [],
+                "block": { "id": "chat-item-noa-blk", "type": "list_item", "props": { "title": { "he": "נועה פרידמן" }, "subtitle": { "he": "תודה רבה על העזרה!" }, "timestamp": "12:15", "avatarInitials": "נפ", "unread": 0 },
+                  "actions": [{ "type": "navigate", "targetScreenId": "wa-conversation", "transition": "shared_axis_x" }] } },
+              { "id": "chat-item-itai", "type": "flex", "direction": "row", "justifyContent": "start", "alignItems": "center", "wrap": false, "padding": { "block": 8, "inline": 16 }, "gap": 12, "children": [],
+                "block": { "id": "chat-item-itai-blk", "type": "list_item", "props": { "title": { "he": "איתי מזרחי" }, "subtitle": { "he": "נתראה מחר בעבודה" }, "timestamp": "אתמול", "avatarInitials": "אמ", "unread": 0 },
+                  "actions": [{ "type": "navigate", "targetScreenId": "wa-conversation", "transition": "shared_axis_x" }] } },
+              { "id": "chat-item-shira", "type": "flex", "direction": "row", "justifyContent": "start", "alignItems": "center", "wrap": false, "padding": { "block": 8, "inline": 16 }, "gap": 12, "children": [],
+                "block": { "id": "chat-item-shira-blk", "type": "list_item", "props": { "title": { "he": "שירה בר" }, "subtitle": { "he": "קיבלתי את הקובץ, תודה!" }, "timestamp": "אתמול", "avatarInitials": "שב", "unread": 0 },
+                  "actions": [{ "type": "navigate", "targetScreenId": "wa-conversation", "transition": "shared_axis_x" }] } }
+            ] },
+            { "id": "wa-chats-fab", "type": "flex", "direction": "row", "justifyContent": "end", "alignItems": "center", "wrap": false, "padding": { "block": 16, "inline": 16 }, "gap": 0, "children": [],
+              "block": { "id": "wa-chats-fab-blk", "type": "fab", "props": { "icon": "message-plus", "label": { "he": "צ'אט חדש" } },
+                "actions": [{ "type": "toggle", "targetBlockId": "wa-chats-empty-blk", "property": "visible", "value": true }] } },
+            { "id": "wa-chats-nav", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 0, "inline": 0 }, "gap": 0, "children": [],
+              "block": { "id": "wa-chats-nav-blk", "type": "navigation_bar", "props": { "labels": [{ "he": "צ'אטים" }, { "he": "עדכונים" }, { "he": "שיחות" }], "icons": ["message", "updates", "phone"], "activeIndex": 0 }, "actions": [] } }
+          ]
+        }
+      },
+      {
+        "id": "wa-conversation",
+        "name": "WhatsApp — שיחה",
+        "appAccent": "whatsapp",
+        "themePack": "m3_stock",
+        "root": {
+          "id": "wa-conv-root", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 0, "inline": 0 }, "gap": 0,
+          "children": [
+            { "id": "wa-conv-appbar", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 0, "inline": 0 }, "gap": 0, "children": [],
+              "block": { "id": "wa-conv-appbar-blk", "type": "top_app_bar", "props": { "title": { "he": "יעל כהן" }, "subtitle": { "he": "מקוון" }, "showBack": true },
+                "actions": [{ "type": "navigate", "targetScreenId": "wa-chats", "transition": "shared_axis_x" }] } },
+            { "id": "wa-conv-divider", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 0, "inline": 0 }, "gap": 0, "children": [],
+              "block": { "id": "wa-conv-divider-blk", "type": "section_divider", "props": { "label": { "he": "היום" } }, "actions": [] } },
+            { "id": "wa-conv-chat", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 8, "inline": 8 }, "gap": 8, "children": [],
+              "block": { "id": "wa-conv-chat-blk", "type": "chat_stream", "props": { "placeholder": { "he": "הודעה" },
+                "messages": [
+                  { "text": { "he": "שלום! מה קורה?" }, "variant": "incoming", "time": "14:30" },
+                  { "text": { "he": "הכל בסדר, עובד על הפרויקט החדש" }, "variant": "outgoing", "time": "14:31", "status": "read" },
+                  { "text": { "he": "איך מתקדם העיצוב?" }, "variant": "incoming", "time": "14:31" },
+                  { "text": { "he": "כמעט סיימתי את מסך הצ'אטים 🎨" }, "variant": "outgoing", "time": "14:32", "status": "read" },
+                  { "text": { "he": "נשמע מעולה! נדבר אחר כך" }, "variant": "incoming", "time": "14:32" }
+                ] },
+                "actions": [{ "type": "toast", "message": "ההודעה נשלחה", "duration": "short4" }] } },
+            { "id": "wa-conv-mute", "type": "flex", "direction": "column", "justifyContent": "start", "alignItems": "stretch", "wrap": false, "padding": { "block": 8, "inline": 16 }, "gap": 0, "children": [],
+              "block": { "id": "wa-conv-mute-blk", "type": "switch_row", "props": { "label": { "he": "השתק התראות" }, "description": { "he": "הצג התראות עבור שיחה זו" }, "checked": false },
+                "actions": [{ "type": "toggle", "targetBlockId": "wa-conv-mute-blk", "property": "variant", "value": "on" }] } }
+          ]
+        }
+      }
+    ]
+  }
+}
